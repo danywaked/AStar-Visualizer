@@ -1,0 +1,28 @@
+# Prerequisites for C++
+# --------------------
+# Build directories
+build/
+bin/
+obj/
+out/
+Release/
+Debug/
+x64/
+x86/
+
+# IDE files
+.vs/
+*.user
+*.suo
+*.sln.docstates
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Executables
+*.exe
+*.o
+*.obj
+A_star
